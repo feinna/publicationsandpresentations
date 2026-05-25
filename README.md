@@ -5,6 +5,10 @@
 Automated Decision Making and Society, Summer School:
   - Introduction to Python for Complete Beginners (https://www.admscentre.org.au/program-day-3-adms-2026-summer-school/)
 
+### May
+Monash University & ADM+S "Error!" Workshop
+  - Testing the LLM-as-a-Judge verification process using open models
+
 ## 2025
 ### November
 Monash University, Media, Film and Journalism HDR Symposium:
